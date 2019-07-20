@@ -4,7 +4,7 @@ you can edit the index.html when you build it.
 
 # for Unity2017 & Unity2018
 
-1.give a "id" and "size" to webgl-content.
+### 1.give a "id" and "size" to webgl-content.
 
 `<div class="webgl-content">`
 
@@ -12,7 +12,7 @@ you can edit the index.html when you build it.
 
 `<div id="webgl-content" class="webgl-content" style="width: 960px; height: 600px">`
 
-2.change gameContainer style
+### 2.change gameContainer style
 
 `<div id="gameContainer" style="width: 960px; height: 600px"></div>`
 
@@ -20,7 +20,7 @@ you can edit the index.html when you build it.
 
 `<div id="gameContainer" style="width: 100%; height: 100%"></div>`
 
-3.change fullscreen element target
+### 3.change fullscreen element target
 
 `<div class="fullscreen" onclick="gameInstance.SetFullscreen(1)"></div>`
 
@@ -30,7 +30,7 @@ you can edit the index.html when you build it.
 
 # for Unity2019
 
-1.give a "id" and "size" to webgl-content.
+### 1.give a "id" and "size" to webgl-content.
 
 `<div class="webgl-content">`
 
@@ -38,7 +38,7 @@ you can edit the index.html when you build it.
 
 `<div id="webgl-content" class="webgl-content" style="width: 960px; height: 600px">`
 
-2.change unityContainer style
+### 2.change unityContainer style
 
 `<div id="unityContainer" style="width: 960px; height: 600px"></div>`
 
@@ -46,7 +46,7 @@ you can edit the index.html when you build it.
 
 `<div id="unityContainer" style="width: 100%; height: 100%"></div>`
 
-3.change fullscreen element target
+### 3.change fullscreen element target
 
 `<div class="fullscreen" onclick="gameInstance.SetFullscreen(1)"></div>`
 
